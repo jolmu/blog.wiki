@@ -2,13 +2,13 @@ Getting married is an important part of anyone's life and there is no better way
 
 Gifting itself is a tradition in many cultures. These are offered during baby showers, birthdays, anniversaries, and weddings. They express deep appreciation and gratitude. Today, it is very common to see return gifts after the celebrations. It does not matter what the occasion is. This kind of present is always appreciated and helps people to remain connected. The fact that they have to be purchased in large numbers, it is hard to settle for the most appropriate one for the list. They can be personalized items, utility items, gift cards, décor items, and so on.
 
-Why give this kind of present
+## Why give this kind of present
 
 When you give presents, it will show guests that you appreciated their presence and the fact that they celebrated with you. The guests also feel honored and appreciated. As such, they feel that they were a part of the special moment. This makes them feel your happiness and gratitude towards them.
 
 There are cultures where the present is an ideal way of the wife or husband to share happiness and good luck after the wedding.
 
-Things to consider when selecting the best
+## Things to consider when selecting the best
 
 When you are making a present choice, it is important to be practical. This should be something that people can be able to see and care for from time to time. This is the way to remind them that they were indeed a part of your day. Great choices include bottle openers and saplings.
 
